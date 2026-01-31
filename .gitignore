@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Data files (too large for git)
+data/raw/*.csv
+data/processed/*.csv
+
+# Model files (binary)
+models/*.joblib
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Egg info
+*.egg-info/
+*.egg
+
+# Logs
+*.log
+
+# Reports (generated)
+model_evaluation_report.txt
